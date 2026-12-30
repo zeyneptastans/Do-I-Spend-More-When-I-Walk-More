@@ -1,0 +1,8 @@
+apple_health_export/
+.DS_Store
+
+# kişisel bilgi içeren ham veriler (IBAN, isimler, mailler)
+data/Hesap Hareketleri*.csv
+data/birlesik_hareketler.csv
+data/banka_temiz.csv
+data/teslimler.mbox
